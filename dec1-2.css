@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+
+body {
+    background-color: aqua;
+}
+
+header,
+main {
+    background-color: white;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 70px;
+  gap: 187px;
+  align-items: center;
+  padding-bottom: 67px !important;
+}
+.header__div1-nav {
+  display: flex;
+  gap: 36px;
+}
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.input {
+  padding: 14px 268px 18px 28px;
+  border-radius: 30px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: black;
+}
+.svg__loupe {
+  position: relative;
+  right: 47px;
+}
+.header__div1-nav a {
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: black;
+}
+
+
+
+main{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 195px;
+}
+
+.main__div1{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+.main__div1-div1{
+display: flex;
+gap: 40px;
+}
+.main__div-h1{
+  font-family: "Montserrat", sans-serif;
+  font-size: 123px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: black;
+}
+.main__div1-h1{
+  font-family: "Montserrat", sans-serif;
+  font-size: 123px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: black;
+}
+.h1__span{
+  font-family: "Montserrat", sans-serif;
+  font-size: 123px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color:  grey;
+}
+.main__div1-p{
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: black;
+}
+.main__div1-button{
+  font-family: "Montserrat", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: black;
+}
+.main__div1-button{
+    background-color:rgba(225, 15, 21, 1);
+    color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 5%;
+  padding: 16px 75px ;   
+  width: 60%;
+  border-radius: 30px;
+  border: transparent; 
+}
+.main__div2{
+    flex: 2;
+}
+.container{
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 25px;
+    padding-right: 25px;
+    max-width: 1600px;
+}
