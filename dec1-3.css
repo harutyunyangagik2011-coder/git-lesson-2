@@ -63,7 +63,7 @@ main {
 
 main{
     display: flex;
-    gap: 100px;
+    gap: 160px;
     justify-content: center;
     align-items: center;
     padding-bottom: 186px;
@@ -134,11 +134,28 @@ gap: 40px;
 }
 .main__div2{
     flex: 2;
+      display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 8px;
+}
+.div1 {
+    grid-row: span 3 / span 3;
+}
+
+
+.div3 {
+    grid-column-start: 2;
+}
+
+.div4 {
+    grid-column-start: 2;
+    grid-row-start: 3;
 }
 .container{
     width: 100%;
     margin: 0 auto;
     padding-left: 25px;
     padding-right: 25px;
-    max-width: 1600px;
+    max-width: 1750px;
 }
